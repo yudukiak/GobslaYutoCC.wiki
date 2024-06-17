@@ -12,9 +12,8 @@ GYCC拡張機能の使い方を記載しております。
 * [ダウンロードについて](01.Download)
 * [アップデートについて](02.Update)
 * [アンインストールについて](03.Uninstall)
-* [設定について](04.00.Setting)
-* [使い方について](05.Used)
-
+* [使い方について](04.Used)
+* [設定について](05.00.Setting)
 
 
 ## <img src="images/1f1fa-1f1f8.png" alt="US" height="25"> English <img src="images/1f1ec-1f1e7.png" alt="UK" height="25">
